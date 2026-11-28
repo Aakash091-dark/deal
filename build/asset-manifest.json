@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "./static/css/main.cc0fbb06.css",
+    "main.js": "./static/js/main.158aac2b.js",
+    "static/media/excel.png": "./static/media/excel.f7ad53809690a1807fa6.png",
+    "static/media/pdf (1).png": "./static/media/pdf (1).46de44589ccd9c856deb.png",
+    "index.html": "./index.html",
+    "main.cc0fbb06.css.map": "./static/css/main.cc0fbb06.css.map",
+    "main.158aac2b.js.map": "./static/js/main.158aac2b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cc0fbb06.css",
+    "static/js/main.158aac2b.js"
+  ]
+}
